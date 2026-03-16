@@ -6,7 +6,7 @@
 <div class="store-hero">
     <div>
         <p class="eyebrow">Modern Store</p>
-        <h1>Premium tech products with a full Laravel cart and checkout flow.Test</h1>
+        <h1>Premium tech products with a full Laravel cart and checkout flow.Testtest</h1>
         <p>Browse products, open a single product page, add items to cart, checkout with Stripe, and land on an order completion page.</p>
     </div>
 
